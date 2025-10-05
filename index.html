@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AR Magazine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ✅ Latest A-Frame -->
+  <script src="https://cdn.jsdelivr.net/npm/aframe@1.5.0/dist/aframe.min.js"></script>
+
+  <!-- ✅ Correct MindAR (1.2.5 CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image.prod.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/aframe/mindar-image-aframe.prod.js"></script>
+
+  <style>
+    body { margin: 0; overflow: hidden; }
+    #fallback { display: none; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+
+<!-- ✅ MindAR scene -->
+<a-scene 
+  mindar-image="imageTargetSrc: ./assets/markers/page01.mind;"
+  color-space="sRGB"
+  renderer="colorManagement: true, physicallyCorrectLights"
+  embedded
+  vr-mode-ui="enabled: false"
+  device-orientation-permission-ui="enabled: true">
+
+  <!-- Camera -->
+  <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+
+  <!-- ✅ Assets -->
+  <a-assets>
+    <!-- Overlay images -->
+    <!-- You can keep adding up to 32 -->
+    <img id="overlay01" src="./assets/overlays/page01.jpg">
+    <img id="overlay02" src="./assets/overlays/page02.jpg">
+    <img id="overlay03" src="./assets/overlays/page03.jpg">
+    <img id="overlay04" src="./assets/overlays/page04.jpg">
+    <img id="overlay05" src="./assets/overlays/page05.jpg">
+    <img id="overlay06" src="./assets/overlays/page06.jpg">
+    <img id="overlay07" src="./assets/overlays/page07.jpg">
+    <img id="overlay08" src="./assets/overlays/page08.jpg">
+    <img id="overlay09" src="./assets/overlays/page09.jpg">
+    <img id="overlay10" src="./assets/overlays/page10.jpg">
+    <img id="overlay11" src="./assets/overlays/page11.jpg">
+    <img id="overlay12" src="./assets/overlays/page12.jpg">
+    <img id="overlay13" src="./assets/overlays/page13.jpg">
+    <img id="overlay14" src="./assets/overlays/page14.jpg">
+    <img id="overlay15" src="./assets/overlays/page15.jpg">
+    <img id="overlay16" src="./assets/overlays/page16.jpg">
+    <img id="overlay17" src="./assets/overlays/page17.jpg">
+    <img id="overlay18" src="./assets/overlays/page18.jpg">
+    <img id="overlay19" src="./assets/overlays/page19.jpg">
+    <img id="overlay20" src="./assets/overlays/page20.jpg">
+    <img id="overlay21" src="./assets/overlays/page21.jpg">
+    <img id="overlay22" src="./assets/overlays/page22.jpg">
+    <img id="overlay23" src="./assets/overlays/page23.jpg">
+    <img id="overlay24" src="./assets/overlays/page24.jpg">
+    <img id="overlay25" src="./assets/overlays/page25.jpg">
+    <img id="overlay26" src="./assets/overlays/page26.jpg">
+    <img id="overlay27" src="./assets/overlays/page27.jpg">
+    <img id="overlay28" src="./assets/overlays/page28.jpg">
+    <img id="overlay29" src="./assets/overlays/page29.jpg">
+    <img id="overlay30" src="./assets/overlays/page30.jpg">
+    <img id="overlay31" src="./assets/overlays/page31.jpg">
+    <img id="overlay32" src="./assets/overlays/page32.jpg">
+  </a-assets>
+
+  <!-- ✅ 32 MindAR targets -->
+  <a-entity mindar-image-target="targetIndex: 0">
+    <a-image src="#overlay01" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 1">
+    <a-image src="#overlay02" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 2">
+    <a-image src="#overlay03" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 3">
+    <a-image src="#overlay04" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 4">
+    <a-image src="#overlay05" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 5">
+    <a-image src="#overlay06" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 6">
+    <a-image src="#overlay07" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 7">
+    <a-image src="#overlay08" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 8">
+    <a-image src="#overlay09" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 9">
+    <a-image src="#overlay10" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 10">
+    <a-image src="#overlay11" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 11">
+    <a-image src="#overlay12" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 12">
+    <a-image src="#overlay13" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 13">
+    <a-image src="#overlay14" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 14">
+    <a-image src="#overlay15" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 15">
+    <a-image src="#overlay16" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 16">
+    <a-image src="#overlay17" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 17">
+    <a-image src="#overlay18" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 18">
+    <a-image src="#overlay19" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 19">
+    <a-image src="#overlay20" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 20">
+    <a-image src="#overlay21" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 21">
+    <a-image src="#overlay22" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 22">
+    <a-image src="#overlay23" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 23">
+    <a-image src="#overlay24" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 24">
+    <a-image src="#overlay25" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 25">
+    <a-image src="#overlay26" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 26">
+    <a-image src="#overlay27" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 27">
+    <a-image src="#overlay28" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 28">
+    <a-image src="#overlay29" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 29">
+    <a-image src="#overlay30" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 30">
+    <a-image src="#overlay31" width="1" height="1"></a-image>
+  </a-entity>
+  <a-entity mindar-image-target="targetIndex: 31">
+    <a-image src="#overlay32" width="1" height="1"></a-image>
+  </a-entity>
+
+</a-scene>
+
+<!-- Fallback -->
+<div id="fallback">
+  <h2>Camera not supported</h2>
+  <p>View the colored version manually:</p>
+  <a href="./assets/overlays/page01.jpg" target="_blank">Page 1</a>
+</div>
+
+<script>
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+    document.querySelector("a-scene").style.display = "none";
+    document.getElementById("fallback").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
